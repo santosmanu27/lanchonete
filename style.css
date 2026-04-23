@@ -1,0 +1,100 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #0f0f0f;
+    color: white;
+}
+
+.topo {
+    background-color: black;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-area img {
+    width: 20em;
+}
+
+nav a {
+    color: gold;
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.banner {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(to right, black, #333);
+}
+
+section {
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: gold;
+}
+
+.produtos {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.item {
+    background: #1a1a1a;
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+    text-align: center;
+}
+
+.item img {
+    width: 100%;
+    min-width: 230px;
+    min-height: 375px;
+    border-radius: 10px;
+}
+
+.preco {
+    display: block;
+    margin: 10px 0;
+    color: gold;
+    font-weight: bold;
+}
+
+button {
+    padding: 8px;
+    background-color: gold;
+    border: none;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ffd700;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: black;
+}
